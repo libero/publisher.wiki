@@ -10,6 +10,8 @@ A small collection of articles on a specific topic compiled by a guest editor
 
 Publication date
 
-PoA: Publication on acceptance
+PoA: Publication on acceptance (eLife)
+
+VoR: Version of record (eLife)
 
 Issue
