@@ -1,14 +1,14 @@
-The terminology used by journals may vary from one to another. Here is a non exhaustive list which is open. 
+The terminology used by journals may vary from one to another. Here is a non-exhaustive list which is open. 
 
-# **Article type** (eLife) / **Category type** (IJM) 
+### **Article type** (eLife) / **Category type** (IJM) 
 
-# **MSAs: Master Subject Area** (eLife) / **Subject Areas** / **Research Categories** (IJM)
+### **MSAs: Master Subject Area** (eLife) / **Subject Areas** / **Research Categories** (IJM)
 
-# **Collection** (eLife) / **Special Issue** (Hindawi)
+### **Collection** (eLife) / **Special Issue** (Hindawi)
 A small collection of articles on a specific topic compiled by a guest editor
 
-Publication date:
+Publication date
 
-Publication on acceptance:
+PoA: Publication on acceptance
 
 Issue
