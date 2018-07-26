@@ -1,10 +1,14 @@
-Terminology used by eLife and other journals:
+The terminology used by journals may vary from one to another. Here is a non exhaustive list which is open. 
 
-Article type: 
+# **Article type** (eLife) / **Category type** (IJM) 
 
-MSA (Master Subject Area):
+# **MSAs: Master Subject Area** (eLife) / **Subject Areas** / **Research Categories** (IJM)
+
+# **Collection** (eLife) / **Special Issue** (Hindawi)
+A small collection of articles on a specific topic compiled by a guest editor
 
 Publication date:
 
 Publication on acceptance:
 
+Issue
