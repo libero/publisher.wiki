@@ -4,7 +4,7 @@ The terminology used by journals may vary from one to another. Here is a non-exh
 **Article type** (eLife) / **Category type** (IJM)
 
 ### Subject
-**MSAs: Master Subject Area** (eLife) / **Subject Areas** / **Research Categories** (IJM)
+**MSAs: Master Subject Area** (eLife) / **Research Categories** (IJM)
 
 ### Collection
 **Collection** (eLife) / **Special Issue** (Hindawi)
