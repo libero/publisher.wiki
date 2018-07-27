@@ -6,7 +6,7 @@ The terminology used by journals may vary from one to another. Here is a non-exh
 * Word used in Libero's code: `article`
 
 ### Subject
-**MSAs: Master Subject Area** (eLife) / **Research Categories** (IJM)
+**MSAs: Major Subject Area**, **Subject**, **Research Category** (eLife) / **Research Categories** (IJM)
 > A category used to classify a journal's articles. E.g. Neuroscience
 * Word used in Libero's code: _subject_
 
