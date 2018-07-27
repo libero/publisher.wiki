@@ -1,10 +1,13 @@
 The terminology used by journals may vary from one to another. Here is a non-exhaustive list which is open. 
 
-### **Article type** (eLife) / **Category type** (IJM)
+### Article type
+**Article type** (eLife) / **Category type** (IJM)
 
-### **MSAs: Master Subject Area** (eLife) / **Subject Areas** / **Research Categories** (IJM)
+### Subject
+**MSAs: Master Subject Area** (eLife) / **Subject Areas** / **Research Categories** (IJM)
 
-### **Collection** (eLife) / **Special Issue** (Hindawi)
+### Collection
+**Collection** (eLife) / **Special Issue** (Hindawi)
 A small collection of articles on a specific topic compiled by a guest editor
 
 
