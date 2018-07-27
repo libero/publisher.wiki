@@ -3,7 +3,7 @@ The terminology used by journals may vary from one to another. Here is a non-exh
 ### Article type
 **Article type** (eLife) / **Category type** (IJM)
 > A classification used to descripte the content of a journal. E.g. Research Article, Book Review
-* Word used in Libero's code: _article_
+* Word used in Libero's code: `article`
 
 ### Subject
 **MSAs: Master Subject Area** (eLife) / **Research Categories** (IJM)
