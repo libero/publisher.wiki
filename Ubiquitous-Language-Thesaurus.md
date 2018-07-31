@@ -15,10 +15,13 @@ The terminology used by journals may vary from one to another. Here is a non-exh
 > A small collection of articles on a specific topic compiled by a guest editor
 * Word used in Libero's code: _collection_
 
+### Issue
+**Issue** (IJM)
+> Research articles bundled together with other content such as editorial notes and book reviews 
+
 Publication date
 
 PoA: Publication on acceptance (eLife)
 
 VoR: Version of record (eLife)
 
-Issue
