@@ -19,6 +19,10 @@ The terminology used by journals may vary from one to another. Here is a non-exh
 **Issue** (IJM)
 > Research articles bundled together with other content such as editorial notes and book reviews 
 
+### Notes
+**Notes** (IJM)
+> They are referred as footnotes or endnotes depending on the journal. 
+
 Publication date
 
 PoA: Publication on acceptance (eLife)
