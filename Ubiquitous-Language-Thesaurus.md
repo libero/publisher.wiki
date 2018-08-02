@@ -25,7 +25,7 @@ The terminology used by journals may vary from one to another. Here is a non-exh
 
 ### Tags
 **Tags** (eLife)
-> Tags are keywords entered manually and other important keywords such as the article type and major subject area
+> Tags are keywords entered manually and other important keywords such as the article type and the subjects of the article
 
 Publication date
 
