@@ -23,6 +23,10 @@ The terminology used by journals may vary from one to another. Here is a non-exh
 **Notes** (IJM)
 > They are referred as footnotes or endnotes depending on the journal. 
 
+### Tags
+**Tags** (eLife)
+> Tags are keywords entered manually and other important keywords such as the article type and major subject area
+
 Publication date
 
 PoA: Publication on acceptance (eLife)
