@@ -29,6 +29,8 @@ The terminology used by journals may vary from one to another. Here is a non-exh
 
 Publication date
 
+Published
+
 PoA: Publication on acceptance (eLife)
 
 VoR: Version of record (eLife)
