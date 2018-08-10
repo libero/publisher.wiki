@@ -1,19 +1,23 @@
 The terminology used by journals may vary from one to another. Here is a non-exhaustive list which is open. 
 
 ### Article type
-**Article type** (eLife) / **Category type** (IJM)
+**Article type** (eLife, Hindawi) / **Category type** (IJM)
 > A classification used to descripte the content of a journal. E.g. Research Article, Book Review
 * Word used in Libero's code: `article`
 
 ### Subject
-**MSA: Major Subject Area**, **Subject**, **Research Category** (eLife) / **Research Categories** (IJM)
+**MSA: Major Subject Area** (eLife) / **Subject Area** (Hindawi) / **Research Categories** (IJM)
 > A category used to classify a journal's articles. E.g. Neuroscience
 * Word used in Libero's code: _subject_
 
 ### Collection
-**Collection** (eLife) / **Special Issue** (Hindawi)
+**Collection** (eLife)
 > A small collection of articles on a specific topic compiled by a guest editor
 * Word used in Libero's code: _collection_
+
+### Special Issue
+**Special collection** (eLife) / **Special Issue** (Hindawi)
+> It is like a pre-advertised collection or mini-temporary journal on a specific topic
 
 ### Issue
 **Issue** (IJM)
