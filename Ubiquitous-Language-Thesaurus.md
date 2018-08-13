@@ -1,7 +1,7 @@
 The terminology used by journals may vary from one to another. Here is a non-exhaustive list which is open. 
 
 ### Article type
-**Article type** (eLife, Hindawi) / **Category type** (IJM)
+**Article type** (eLife, Hindawi, RSC) / **Category type** (IJM)
 > A classification used to descripte the content of a journal. E.g. Research Article, Book Review
 * Word used in Libero's code: `article`
 
