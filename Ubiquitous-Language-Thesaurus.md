@@ -34,6 +34,12 @@ The terminology used by journals may vary from one to another. Here is a non-exh
 ### PoA
 PoA: Publication on acceptance (eLife), JAM: Just on Acceptance Manuscript (RSC)
 
+### Back issues
+**Archive** (eLife)
+
+### Archive
+**Archive** (Hindawi)
+> Articles from terminated jounrnals.
 
 Publication date
 
